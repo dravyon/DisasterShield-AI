@@ -1,0 +1,60 @@
+{
+  "study": "Chennai, Chengalpattu, Tiruvallur, Kancheepuram district centroids",
+  "source": "NASA POWER PRECTOTCORR daily point API",
+  "target": "next-day rainfall > 95th percentile of training target rainfall",
+  "threshold_mm": 17.19,
+  "threshold_fit": "training period only",
+  "split": "chronological dates: 70% train, 15% validation window reserved, 15% final test",
+  "train_date_end_exclusive": "2019-02-23",
+  "test_date_start": "2023-01-10",
+  "counts": {
+    "train": 26452,
+    "validation_reserved": 5668,
+    "test": 5672,
+    "test_positive": 259
+  },
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.6981664315937941,
+      "precision": 0.11087305838243171,
+      "recall": 0.7992277992277992,
+      "f1": 0.1947318908748824,
+      "average_precision": 0.16343055713378193,
+      "roc_auc": 0.8120676164274908,
+      "confusion_matrix_labels_0_1": [
+        [
+          3753,
+          1660
+        ],
+        [
+          52,
+          207
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.9442877291960508,
+      "precision": 0.2644628099173554,
+      "recall": 0.12355212355212356,
+      "f1": 0.16842105263157894,
+      "average_precision": 0.16524129918108843,
+      "roc_auc": 0.8142987673746956,
+      "confusion_matrix_labels_0_1": [
+        [
+          5324,
+          89
+        ],
+        [
+          227,
+          32
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "Extreme rainfall is a meteorological proxy, not an observed flood label.",
+    "NASA POWER precipitation is gridded/derived and may smooth local rainfall extremes.",
+    "Four centroid series do not support street-level claims.",
+    "Metrics are descriptive; independent spatial validation is a later phase."
+  ]
+}

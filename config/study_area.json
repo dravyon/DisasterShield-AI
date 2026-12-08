@@ -1,0 +1,11 @@
+{
+  "start_date": "2001-01-01",
+  "end_date": null,
+  "districts": {
+    "Chennai": {"latitude": 13.0827, "longitude": 80.2707},
+    "Chengalpattu": {"latitude": 12.6921, "longitude": 79.9776},
+    "Tiruvallur": {"latitude": 13.1439, "longitude": 79.9080},
+    "Kancheepuram": {"latitude": 12.8185, "longitude": 79.6947}
+  },
+  "parameter": "PRECTOTCORR"
+}
